@@ -103,7 +103,7 @@ contactForm.addEventListener("submit", async (event) => {
     Swal.fire({
       title: "Thank you!",
       text: "We'll contact you shortly to discuss your yacht rental.",
-      imageUrl: "../images/hero/hero-bg.jpg",
+      imageUrl: "./images/hero/hero-bg.jpg",
       imageWidth: 360,
       imageAlt: "Yacht image",
       confirmButtonColor: "#1b414b",
