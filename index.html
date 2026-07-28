@@ -77,67 +77,76 @@
             </a>
           </li>
         </ul>
-        <button class="open-menu-btn" type="button">
+        <button
+          class="open-menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
           <svg class="open-menu-icon" width="28" height="28">
             <use href="./images/icons.svg#open-menu"></use>
-          </svg>
-          <svg class="close-menu-icon" width="28" height="28">
-            <use href="./images/icons.svg#close-menu"></use>
           </svg>
         </button>
       </div>
     </header>
-    <div class="mobile-menu-wrapper">
-      <nav class="mobile-nav">
-        <ul class="mobile-nav-list">
-          <li class="mobile-nav-item">
-            <a class="mobile-nav-link" href="#about">About</a>
+    <div class="overlay">
+      <div class="mobile-menu-wrapper">
+        <button class="close-menu-btn" type="button" aria-label="Close menu">
+          <svg class="mobile-menu-icon" width="28" height="28">
+            <use href="./images/icons.svg#close-menu"></use>
+          </svg>
+        </button>
+        <nav class="mobile-nav">
+          <ul class="mobile-nav-list">
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="#about">About</a>
+            </li>
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="#yachts">Yachts</a>
+            </li>
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="#reviews">Reviews</a>
+            </li>
+          </ul>
+        </nav>
+        <ul class="mobile-soc-list">
+          <li class="mobile-soc-item">
+            <a
+              class="mobile-soc-link"
+              href="https://www.instagram.com/"
+              target="_blank"
+              aria-label="link to Instagram"
+              ><svg class="mobile-soc-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-instagram"></use>
+              </svg>
+            </a>
           </li>
-          <li class="mobile-nav-item">
-            <a class="mobile-nav-link" href="#yachts">Yachts</a>
+          <li class="mobile-soc-item">
+            <a
+              class="mobile-soc-link"
+              href="https://www.youtube.com/"
+              target="_blank"
+              aria-label="link to YouTube"
+            >
+              <svg class="mobile-soc-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-youtube"></use>
+              </svg>
+            </a>
           </li>
-          <li class="mobile-nav-item">
-            <a class="mobile-nav-link" href="#reviews">Reviews</a>
+          <li class="mobile-soc-item">
+            <a
+              class="mobile-soc-link"
+              href="https://www.facebook.com/"
+              target="_blank"
+              aria-label="link to Facebook"
+            >
+              <svg class="mobile-soc-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-facebook"></use>
+              </svg>
+            </a>
           </li>
         </ul>
-      </nav>
-      <ul class="mobile-soc-list">
-        <li class="mobile-soc-item">
-          <a
-            class="mobile-soc-link"
-            href="https://www.instagram.com/"
-            target="_blank"
-            aria-label="link to Instagram"
-            ><svg class="mobile-soc-icon" width="24" height="24">
-              <use href="./images/icons.svg#instagram"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="mobile-soc-item">
-          <a
-            class="mobile-soc-link"
-            href="https://www.youtube.com/"
-            target="_blank"
-            aria-label="link to YouTube"
-          >
-            <svg class="mobile-soc-icon" width="24" height="24">
-              <use href="./images/icons.svg#youtube"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="mobile-soc-item">
-          <a
-            class="mobile-soc-link"
-            href="https://www.facebook.com/"
-            target="_blank"
-            aria-label="link to Facebook"
-          >
-            <svg class="mobile-soc-icon" width="24" height="24">
-              <use href="./images/icons.svg#facebook"></use>
-            </svg>
-          </a>
-        </li>
-      </ul>
+      </div>
     </div>
     <main>
       <!-- section hero -->
@@ -152,7 +161,7 @@
             unforgettable journey surrounded by breathtaking views and
             state-of-the-art amenities.
           </p>
-          <a class="hero-link" href="#" id="">Yacht rental</a>
+          <a class="hero-link" href="#contact" id="">Yacht rental</a>
         </div>
       </section>
       <!-- section about -->
@@ -346,7 +355,7 @@
               </div>
             </li>
           </ul>
-          <a class="yachts-link" href="#" id="">Yacht rental</a>
+          <a class="yachts-link" href="#contact">Yacht rental</a>
         </div>
       </section>
       <!-- section features -->
@@ -414,7 +423,7 @@
         </div>
       </section>
       <!-- section contact -->
-      <section class="contact">
+      <section class="contact" id="contact">
         <div class="container">
           <div class="contact-image-wrapper">
             <picture>
@@ -455,6 +464,7 @@
                   type="text"
                   name="username"
                   placeholder="Full Name"
+                  autocomplete="name"
                 />
               </label>
               <label class="form-label">
@@ -463,6 +473,7 @@
                   type="email"
                   name="email"
                   placeholder="Email"
+                  autocomplete="email"
                 />
               </label>
               <label class="form-label">
@@ -471,6 +482,7 @@
                   type="tel"
                   name="phone"
                   placeholder="Phone number"
+                  autocomplete="tel"
                 />
               </label>
               <label class="form-label-textarea">
@@ -614,5 +626,8 @@
         </div>
       </div>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>
